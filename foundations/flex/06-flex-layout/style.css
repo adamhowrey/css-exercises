@@ -60,3 +60,7 @@ body {
   text-decoration: none;
   color: #83868f;
 }
+
+.content button {
+  padding: 8px 16px;
+}
