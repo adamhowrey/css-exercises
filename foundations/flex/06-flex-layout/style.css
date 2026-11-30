@@ -32,13 +32,14 @@ body {
   flex-direction: column;
 }
 
-.header {
+.header, 
+.footer {
   display: flex;
   justify-content: space-between;
 }
 
-.header .left-links,
-.header .right-links {
+.left-links,
+.right-links {
   display: flex;
   list-style: none;
   gap: 8px;
@@ -46,3 +47,8 @@ body {
   margin: 16px;
 }
 
+.left-links a,
+.right-links a {
+  text-decoration: none;
+  color: #83868f;
+}
