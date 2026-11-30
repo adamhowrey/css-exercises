@@ -50,7 +50,7 @@ body {
 .right-links {
   display: flex;
   list-style: none;
-  gap: 8px;
+  gap: 16px;
   padding: 0;
   margin: 16px;
 }
