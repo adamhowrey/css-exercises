@@ -32,3 +32,17 @@ body {
   flex-direction: column;
 }
 
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header .left-links,
+.header .right-links {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+  padding: 0;
+  margin: 16px;
+}
+
