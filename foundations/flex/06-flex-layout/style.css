@@ -115,3 +115,27 @@ ul {
   gap: 16px
 }
 */
+
+/* 
+=== FLEX: 1 vs JUSTIFY-CONTENT: SPACE-BETWEEN ===
+
+MY SOLUTION (body):
+  justify-content: space-between;
+  → Distributes available space EVENLY between all children
+  → Pushes first item to start, last item to end, spaces others between
+
+TOP'S SOLUTION (body):
+  .content { flex: 1; }
+  → .content CLAIMS all leftover space after header/footer take what they need
+  → More explicit control over which element should grow
+
+WHEN TO USE EACH:
+- space-between: When you want equal distribution between items
+- flex: 1: When you want ONE specific item to be "greedy" and fill remaining space
+
+Both work for this layout, but flex: 1 is a fundamental pattern 
+for complex layouts where one section needs to dominate available space.
+
+ANALOGY: space-between arranges items evenly on a shelf.
+         flex: 1 says "this item gets the whole shelf, others get what they need."
+*/
