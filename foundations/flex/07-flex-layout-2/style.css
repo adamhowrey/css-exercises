@@ -43,4 +43,10 @@ body {
 .content {
   display: flex;
   flex-wrap: wrap;
+  padding: 32px;
+  gap: 16px;
+}
+
+.card {
+  max-width: 300px;
 }
