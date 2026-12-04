@@ -37,6 +37,7 @@ body {
 
 .sidebar-content {
   display: flex;
+  flex: 1;
 }
 
 .content {
