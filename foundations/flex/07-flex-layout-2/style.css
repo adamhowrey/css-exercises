@@ -40,6 +40,24 @@ body {
   flex: 1;
 }
 
+.sidebar {
+  min-width: 250px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 4px;
+}
+
+.sidebar ul li {
+  padding: 8px;
+}
 .content {
   display: flex;
   flex-wrap: wrap;
@@ -57,4 +75,11 @@ body {
   align-items: center;
   padding: 16px;
   font-weight: bolder;
+  font-size: 24px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
