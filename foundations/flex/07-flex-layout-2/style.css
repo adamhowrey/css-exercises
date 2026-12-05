@@ -30,13 +30,19 @@ body {
 
 /* My solution */
 
-body {
+body,
+.sidebar-content,
+.content,
+.header,
+.footer {
   display: flex;
+}
+
+body {
   flex-direction: column;
 }
 
 .sidebar-content {
-  display: flex;
   flex: 1;
 }
 
@@ -58,30 +64,29 @@ body {
 .sidebar ul li {
   padding: 8px;
 }
+
 .content {
-  display: flex;
   flex-wrap: wrap;
   padding: 32px;
   gap: 16px;
 }
 
 .card {
-  max-width: 300px;
+  width: 300px;
   padding: 12px;
 }
 
 .header {
-  display: flex;
-  align-items: center;
   font-weight: bolder;
   font-size: 24px;
   padding-left: 16px;
 }
 
 .footer {
-  display: flex;
   justify-content: center;
-  align-items: center;
 }
 
-
+.header,
+.footer {
+  align-items: center;
+}
