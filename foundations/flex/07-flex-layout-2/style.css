@@ -30,19 +30,13 @@ body {
 
 /* My solution */
 
-body,
-.sidebar-content,
-.content,
-.header,
-.footer {
-  display: flex;
-}
-
 body {
+  display: flex;
   flex-direction: column;
 }
 
 .sidebar-content {
+  display: flex;
   flex: 1;
 }
 
@@ -66,6 +60,7 @@ body {
 }
 
 .content {
+  display: flex;
   flex-wrap: wrap;
   padding: 32px;
   gap: 16px;
@@ -77,16 +72,17 @@ body {
 }
 
 .header {
+  display: flex;
+  align-items: center;
   font-weight: bolder;
   font-size: 24px;
   padding-left: 16px;
 }
 
 .footer {
+  display: flex;
   justify-content: center;
-}
-
-.header,
-.footer {
   align-items: center;
 }
+
+
